@@ -1,0 +1,16 @@
+{
+  "name": "javascript_react",
+  "version": "1.0.0",
+  "description": "JavaScript Practice",
+  "scripts": {
+    "start": "parcel index.html",
+    "build": "parcel build index.html"
+  },
+  "dependencies": {
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3"
+  },
+  "devDependencies": {
+    "parcel": "^2.16.3"
+  }
+}
